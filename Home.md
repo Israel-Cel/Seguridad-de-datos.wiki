@@ -1,1 +1,1 @@
-BITACORA
+La seguridad de datos consiste en proteger la información digital contra accesos no autorizados, pérdidas, alteraciones o robos. Su objetivo es garantizar la confidencialidad, para que solo personas autorizadas accedan a los datos; la integridad, para que la información no sea modificada sin permiso; y la disponibilidad, para que los datos estén accesibles cuando se necesiten. Se aplican medidas como cifrado, control de accesos, copias de seguridad y monitoreo para reducir riesgos y evitar ataques cibernéticos.
